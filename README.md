@@ -2,7 +2,7 @@
 
 **МАИ · ВАРКТ · ВМГГ Квазар · М8О-112БВ-26**
 
-[Отчёт](docs/Apollo8_Report.pdf) · [Презентация](slides/Apollo8.pdf) · [Видео полёта, 1 мин 59 с](video/Apollo8.mp4) · [Девять графиков](graphs/Apollo8_graphs_20261223.pdf)
+[Отчёт](docs/Apollo8_Report.pdf) · [Презентация](docs/Apollo8_Slides.pdf) · [Видео полёта, 1 мин 59 с](video/Apollo8.mp4) · [Девять графиков](graphs/Apollo8_graphs_20261223.pdf)
 
 Мы повторили в KSP основные манёвры «Аполлона-8» и сравнили полёт с расчётом на Python. После торможения у Муны получили эллиптическую орбиту. Период обращения по телеметрии составил 4 499,06 с, по модели 4 544,88 с. Расхождение в **1,02 %** относится к периоду обращения.
 
@@ -12,8 +12,7 @@
 
 | Папка | Содержимое |
 |---|---|
-| [docs](docs/) | Отчёт в [Word](docs/Apollo8_Report.docx) и PDF |
-| [slides](slides/) | Презентация в [PowerPoint](slides/Apollo8.pptx) и PDF |
+| [docs](docs/) | [Отчёт в Word](docs/Apollo8_Report.docx) и [презентация в PowerPoint](docs/Apollo8_Slides.pptx), оба документа также доступны в PDF |
 | [video](video/) | Девять фрагментов полёта с подписями |
 | [ksp](ksp/) | [Ракета Apollo-8](ksp/Apollo-8.craft) для ангара VAB. Автор конструкции по файлу — Jett Quasar |
 | [code](code/) | Запись телеметрии, решение уравнений и проверка результатов |
