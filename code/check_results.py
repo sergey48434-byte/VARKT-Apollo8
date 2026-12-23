@@ -4,12 +4,12 @@ from numpy.linalg import norm
 from flight_legend import data, parts, solve
 
 
-# Формула (9). Среднеквадратичная ошибка в единицах исходной величины.
+# Среднеквадратичная ошибка в единицах исходной величины.
 def rmse(model, ksp):
     return np.sqrt(np.mean((model - ksp) ** 2))
 
 
-# Формула (10). По координатам и скорости находим большую полуось и период.
+# По координатам и скорости находим большую полуось и период.
 def orbit(y, mu):
     r = norm(y[:3])
     v = norm(y[3:6])
