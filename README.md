@@ -2,7 +2,7 @@
 
 **МАИ · ВАРКТ · ВМГГ Квазар · М8О-112БВ-26**
 
-**Видео полёта на YouTube** · [KSP Аполлон-8](https://youtu.be/46Xz3ysCw14) · 1080p · ×5
+**Видео полёта на YouTube** · [KSP Аполлон-8](https://youtu.be/46Xz3ysCw14) ·
 
 [Отчёт](docs/Apollo8_Report.pdf) · [Презентация](docs/Apollo8_Slides.pdf) · [Девять графиков](graphs/Apollo8_graphs_20261223.pdf)
 
