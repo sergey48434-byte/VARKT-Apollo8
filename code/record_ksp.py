@@ -36,7 +36,7 @@ def record(game, file):
 
 if __name__ == "__main__":
     import krpc
-    path = Path(__file__).with_name(time.strftime("flight_%Y%m%d_%H%M%S.csv"))
+    path = Path(__file__).resolve().parents[1] / "data" / (time.strftime("flight_%Y%m%d_%H%M%S.csv"))
     conn = krpc.connect(name="VARKT")
     try:
         with path.open("x", encoding="utf-8-sig", newline="") as file:

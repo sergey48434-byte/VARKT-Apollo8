@@ -7,7 +7,7 @@ from scipy.interpolate import PchipInterpolator
 
 # Читаем запись KSP. Номера строк считаем с нуля, без заголовка.
 folder = Path(__file__).parent
-data = pd.read_csv(folder / "flight_20261223_152808.csv", sep=";")
+data = pd.read_csv(folder.parent / "data" / "flight_20261223_152808.csv", sep=";")
 parts = [(9, 532), (738, 980), (981, 1623)]  # Взлёт, перелёт, орбита Муны.
 
 def solve(d, mu, R, B):
@@ -61,7 +61,7 @@ def plot(title, xlabel, ylabel, model, ksp, radius=0):
     if radius:
         ax.add_patch(plt.Circle((0, 0), radius, color="lightgray"))
         ax.set_aspect("equal", adjustable="datalim")
-    fig.savefig(folder / (title + ".png"), dpi=160, bbox_inches="tight")
+    fig.savefig(folder.parent / "graphs" / (title + ".png"), dpi=160, bbox_inches="tight")
     plt.close(fig)
 
 def draw(n, d):
