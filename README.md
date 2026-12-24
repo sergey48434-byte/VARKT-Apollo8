@@ -36,7 +36,7 @@
 
 ```sh
 py -m pip install -r code/requirements.txt
-py code/flight_legend.py
+py code/main.py
 py code/check_results.py
 ```
 
@@ -65,4 +65,4 @@ py code/check_results.py
 py code/record_ksp.py
 ```
 
-Для остановки нажмите Ctrl+C. Скрипт создаст в папке data CSV с датой и временем. Для расчёта нового полёта замените имя CSV и индексы участков в переменной parts в начале flight_legend.py.
+Для остановки нажмите Ctrl+C. Скрипт создаст в папке data CSV с датой и временем. Для расчёта нового полёта замените имя CSV и индексы участков в переменной parts в начале main.py.

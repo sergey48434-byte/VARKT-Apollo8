@@ -1,7 +1,7 @@
 """Проверка чисел из таблиц 2 и 3 отчёта по тому же файлу KSP."""
 import numpy as np
 from numpy.linalg import norm
-from flight_legend import data, parts, solve
+from main import data, parts, solve
 
 
 # Среднеквадратичная ошибка в единицах исходной величины.
